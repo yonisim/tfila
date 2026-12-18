@@ -788,8 +788,8 @@ async function show_footer_custom_message_if_needed(current_date, into_elem_id){
         show_footer = true;
     }
 
-    if(is_between_dates(current_date, '2025-12-30T05:00', '2025-12-30T17:20')){
-        messages.push('צום עשרה בטבת | מנחה: 16:15 | ערבית וצאת הצום: 17:05');
+    if(is_between_dates(current_date, '2026-12-19T05:00', '2026-12-20T17:20')){
+        messages.push('צום עשרה בטבת | מנחה: 16:10 | ערבית וצאת הצום: 16:59');
         show_footer = true;
     }
 
